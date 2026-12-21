@@ -123,6 +123,9 @@ button{font-family:inherit;}
 .guide .off{font-size:14px;margin-right:8px;}
 .guide dd s{color:#777;margin-right:6px;}
 .pick .p-price s{display:block;font-size:15px;color:#777;font-weight:500;text-align:right;line-height:1.2;}
+.notice-id{display:flex;gap:14px;align-items:center;background:#fff8e1;border:3px solid #e65100;border-radius:10px;padding:16px 20px;margin-top:18px;font-size:20px;font-weight:700;line-height:1.55;color:#3e2723;}
+.notice-id .ni-ico{font-size:34px;line-height:1;flex:0 0 auto;}
+.notice-id b{color:#c62828;}
 .promo{background:var(--red);color:#fff;text-align:center;padding:14px 16px;font-size:22px;font-weight:900;letter-spacing:-.01em;line-height:1.4;}
 .promo em{font-style:normal;color:#ffeb3b;}
 .promo small{display:block;font-size:16px;font-weight:500;opacity:.95;}
@@ -351,6 +354,7 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
     <div class="month-tabs" id="monthTabs" role="tablist" aria-label="월 선택"></div>
     <div id="monthBody"></div>
     <p class="sched-note">※ 교육 일정은 내부 사정에 따라 변경될 수 있습니다. · 교육 장소: 세스코 양산교육장 (경남 양산시 동면 석금산로 24, 1층 101호)</p>
+    <div class="notice-id"><span class="ni-ico">⚠️</span><div><b>대리 출석은 불가합니다.</b><br>교육 당일 <b>본인 신분증을 반드시 지참</b>해 주세요.</div></div>
     <details class="acc" style="margin-top:18px;">
       <summary>📋 2027년 전체 일정표 한눈에 보기 (12개월)</summary>
       <div class="acc-body scroll-x" id="yearTable"></div>
@@ -408,6 +412,7 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
         </div>
       </div>
 
+      <div class="after-note" style="border-top:2px solid var(--line);background:#fff8e1;"><span style="font-size:26px;line-height:1.2;">⚠️</span><div><b style="color:var(--red);">대리 출석은 불가합니다.</b> 교육 당일 <b style="color:var(--red);">본인 신분증을 반드시 지참</b>해 주세요.</div></div>
       <div class="after-note">
         <span style="font-size:26px;line-height:1.2;">✅</span>
         <div><b>접수 후 안내</b> · 담당자가 신청서를 확인한 뒤 전화 또는 문자로 접수 확인과 수강료 안내를 드립니다. 교육 당일에는 <b>본인 신분증</b>을 꼭 지참해 주세요.</div>
@@ -420,8 +425,7 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
         <ul>
           <li>시험 60점 이상, 출석 80% 이상이면 수료증이 발급됩니다.</li>
           <li>교육 당일 수료식에서 즉시 발급됩니다.</li>
-          <li>본인 명의 신분증을 지참해 주세요.</li>
-          <li>대리 이수는 불가합니다.</li>
+          <li class="red">대리 출석 불가 · 본인 신분증을 반드시 지참해 주세요.</li>
         </ul>
       </div>
       <div class="info-box">

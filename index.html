@@ -21,6 +21,8 @@
 <meta name="google-site-verification" content="xhKLnAmZa5MDltnVjiNXbzta35u7htXGVGss1V6T1qY" />
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
+/* 세스코 R체: fonts 폴더에 CescoR.woff2(또는 .woff/.ttf) 파일을 넣으면 적용됩니다. 없으면 Noto Sans KR로 표시됩니다. */
+@font-face{font-family:'CescoR';font-weight:400;font-style:normal;font-display:swap;src:local('CESCO R'),local('CescoR'),local('세스코 R'),local('세스코R'),url('fonts/CescoR.woff2') format('woff2'),url('fonts/CescoR.woff') format('woff'),url('fonts/CescoR.ttf') format('truetype');}
 *{box-sizing:border-box;margin:0;padding:0;}
 :root{
   --blue:#0099CC;--blue-dark:#006B99;--blue-deep:#003d5c;--blue-light:#E8F6FB;--blue-line:#B3E0F2;
@@ -28,7 +30,7 @@
   --max:1080px;
 }
 html{scroll-behavior:smooth;scroll-padding-top:84px;}
-body{font-family:'Noto Sans KR',sans-serif;font-size:18px;line-height:1.7;color:var(--ink);background:#fff;-webkit-text-size-adjust:100%;}
+body{font-family:'CescoR','CESCO R','세스코 R','Noto Sans KR',sans-serif;font-size:18px;line-height:1.7;color:var(--ink);background:#fff;-webkit-text-size-adjust:100%;}
 a{color:inherit;}
 button{font-family:inherit;}
 :focus-visible{outline:3px solid #ff9800;outline-offset:2px;}
@@ -114,8 +116,16 @@ button{font-family:inherit;}
 .tag{display:inline-block;margin-top:6px;background:var(--blue-light);border:1px solid var(--blue-line);color:var(--blue-dark);font-size:15px;font-weight:700;padding:2px 10px;border-radius:4px;}
 .crs .lbl{display:block;font-size:14px;color:var(--sub);font-weight:500;line-height:1.3;}
 .crs .time{font-size:21px;font-weight:900;}
-.crs .price s{font-size:15px;color:#777;display:block;line-height:1.3;}
+.crs .price s{font-size:16px;color:#777;display:block;line-height:1.3;}
 .crs .price b{font-size:24px;font-weight:900;color:var(--red);}
+.crs .price b.big{font-size:30px;line-height:1.2;letter-spacing:-.02em;}
+.off{display:inline-block;background:var(--red);color:#fff;font-size:15px;font-weight:900;padding:1px 9px;border-radius:4px;margin-bottom:2px;}
+.guide .off{font-size:14px;margin-right:8px;}
+.guide dd s{color:#777;margin-right:6px;}
+.pick .p-price s{display:block;font-size:15px;color:#777;font-weight:500;text-align:right;line-height:1.2;}
+.promo{background:var(--red);color:#fff;text-align:center;padding:14px 16px;font-size:22px;font-weight:900;letter-spacing:-.01em;line-height:1.4;}
+.promo em{font-style:normal;color:#ffeb3b;}
+.promo small{display:block;font-size:16px;font-weight:500;opacity:.95;}
 .crs .price .sale-note{font-size:13px;color:var(--red);font-weight:700;}
 .empty-month{background:var(--bg);border:2px dashed var(--line);border-radius:10px;padding:36px 20px;text-align:center;font-size:19px;}
 .empty-month b{display:block;font-size:22px;margin-bottom:6px;}
@@ -298,6 +308,8 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
   </div>
 </header>
 
+<div class="promo">🎉 2027년 한 해 동안 <em>전 과정 수강료 50% 할인</em><small>경영자과정 25,000원 · 팀장과정 125,000원 · 정기·팀원과정 50,000원 · 식품 전문교육 100,000원</small></div>
+
 <!-- HERO -->
 <section class="hero">
   <div class="wrap hero-in">
@@ -324,7 +336,7 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
     <div class="trust-item"><b>식약처 제10호</b>공식 지정 교육기관</div>
     <div class="trust-item"><b>수료증 당일 발급</b>정부 공식 수료증</div>
     <div class="trust-item"><b>무료 주차</b>세스코 전용 주차장</div>
-    <div class="trust-item"><b>다양한 과정</b>HACCP 교육 · 식품 전문교육</div>
+    <div class="trust-item"><b>2027년 50% 할인</b>전 과정 수강료 반값</div>
   </div>
 </div>
 
@@ -338,7 +350,7 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
     </div>
     <div class="month-tabs" id="monthTabs" role="tablist" aria-label="월 선택"></div>
     <div id="monthBody"></div>
-    <p class="sched-note">※ 교육 일정은 내부 사정에 따라 변경될 수 있습니다. · 교육 장소: 세스코 양산교육장 (경남 양산시 동면 석금산로 24, 1층 101호) · 비대면 원격교육은 교육장에 오지 않고 받는 과정입니다.</p>
+    <p class="sched-note">※ 교육 일정은 내부 사정에 따라 변경될 수 있습니다. · 교육 장소: 세스코 양산교육장 (경남 양산시 동면 석금산로 24, 1층 101호)</p>
     <details class="acc" style="margin-top:18px;">
       <summary>📋 2027년 전체 일정표 한눈에 보기 (12개월)</summary>
       <div class="acc-body scroll-x" id="yearTable"></div>
@@ -356,7 +368,7 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
     </div>
 
     <div class="apply-box">
-      <div class="apply-banner">📝 신청서를 <b>내려받아 작성·서명</b>한 뒤 <b>이메일로 보내시면</b> 접수됩니다.</div>
+      <div class="apply-banner">🎉 2027년 전 과정 <b>수강료 50% 할인</b> · 신청서를 <b>내려받아 작성·서명</b>한 뒤 <b>이메일로 보내시면</b> 접수됩니다.</div>
 
       <div class="astep">
         <div class="astep-num">1</div>
@@ -389,10 +401,8 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
             <div class="mb-label">✉️ 신청서 받는 이메일</div>
             <div class="mb-addr" id="mailAddr">mike@cesco.co.kr</div>
           </div>
-          <div class="mail-actions">
-            <a class="btn btn-red" id="mailBtn" href="mailto:mike@cesco.co.kr">✉️ 메일 바로 쓰기</a>
-            <button class="btn btn-outline" type="button" id="copyBtn">📋 이메일 주소 복사</button>
-          </div>
+          <button class="btn btn-red btn-block" type="button" id="copyBtn" style="font-size:22px;min-height:64px;">📋 이메일 주소 복사하기</button>
+          <p style="font-size:17px;color:var(--sub);margin-top:8px;">복사한 주소를 사용하시는 메일(네이버·다음·지메일 등)의 <b>'받는 사람'</b>에 붙여넣고, 작성·서명한 신청서 사진을 첨부해 보내주세요.</p>
           <div class="copied" id="copied" role="status">✔ 이메일 주소가 복사되었습니다.</div>
           <p class="alt-way">메일이 어려우시면 <b>팩스 055-367-9512</b> 또는 전화 <a href="tel:01034192071" style="font-weight:700;">010-3419-2071</a> · <a href="tel:01074395758" style="font-weight:700;">010-7439-5758</a> 로 문의해 주세요.</p>
         </div>
@@ -419,8 +429,6 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
         <ul>
           <li class="red">교육 전일까지 취소하시면 전액 환불됩니다.</li>
           <li class="red">연락 없이 결석하시면 환불이 불가합니다.</li>
-          <li>회원은 "나의 강의실"에서 환불 신청</li>
-          <li>비회원은 교육센터로 별도 연락</li>
           <li>최소 정원 미달 시 폐강되며 전액 환불됩니다.</li>
         </ul>
       </div>
@@ -543,9 +551,7 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
       <div class="acc-body">영업자(대표자)가 HACCP 팀장을 겸직하는 경우, <strong>팀장과정을 들으시면 경영자과정을 들은 것으로 인정</strong>됩니다. 경영자과정을 따로 듣지 않으셔도 됩니다.</div></details>
     <details class="acc"><summary><span><span class="q">Q</span>HACCP 팀원교육은 꼭 받아야 하나요?</span></summary>
       <div class="acc-body">HACCP 팀원이 구성되어 있고, 팀장교육을 수료한 팀장이 직접 교육할 수 있다면 별도 팀원과정은 필요하지 않을 수 있습니다. 자체 교육이 어려운 경우에는 교육기관의 팀원과정 수강을 권장합니다.</div></details>
-    <details class="acc"><summary><span><span class="q">Q</span>정기교육은 꼭 교육장에 와야 하나요?</span></summary>
-      <div class="acc-body">정기과정은 교육장에서 받는 <strong>집합교육</strong>과 교육장에 오지 않고 받는 <strong>비대면(원격)교육</strong>이 모두 운영됩니다. 날짜는 위 교육일정에서 확인하시고, 수강 방법은 담당자(010-3419-2071 / 010-7439-5758)에게 문의해 주세요.</div></details>
-    <details class="acc"><summary><span><span class="q">Q</span>수료증은 언제 받을 수 있나요?</span></summary>
+        <details class="acc"><summary><span><span class="q">Q</span>수료증은 언제 받을 수 있나요?</span></summary>
       <div class="acc-body">시험 60점 이상, 출석 80% 이상이면 <strong>교육 당일 수료식에서 바로 발급</strong>됩니다. 재발급은 세스코 아카데미(cescoacademy.co.kr)에서 신청하세요.</div></details>
     <details class="acc"><summary><span><span class="q">Q</span>신청서는 꼭 메일로 보내야 하나요?</span></summary>
       <div class="acc-body">신청서를 촬영한 사진 또는 스캔 파일을 이메일(mike@cesco.co.kr)로 보내시는 것이 기본 방법입니다. 메일이 어려우시면 팩스(055-367-9512)로 보내시거나, 담당자(010-3419-2071 / 010-7439-5758)에게 전화 주세요.</div></details>
@@ -622,6 +628,11 @@ details.acc .acc-body{padding:18px 22px 22px;font-size:18px;line-height:1.8;colo
    ===================================================================== */
 const YEAR = 2027;
 const MAIL = 'mike@cesco.co.kr';
+const DISCOUNT = 0.5;   // 2027년 전 과정 50% 할인 (0이면 할인 표시가 사라집니다)
+const salePrice = c => Math.round(c.price * (1 - DISCOUNT));
+const priceHTML = (c, big) => DISCOUNT
+  ? `<span class="off">${Math.round(DISCOUNT*100)}% 할인</span><s>${won(c.price)}</s><b class="${big?'big':''}">${won(salePrice(c))}</b>`
+  : `<b class="${big?'big':''}">${won(c.price)}</b>`;
 
 const COURSES = {
   mgr:   { group:'HACCP 교육', name:'HACCP 경영자과정', short:'경영자', tag:'최초 1회', hours:'2시간', price:50000,
@@ -635,10 +646,6 @@ const COURSES = {
   reg:   { group:'HACCP 교육', name:'HACCP 정기과정', short:'정기', tag:'연 1회 의무', hours:'4시간', price:100000,
            target:'HACCP 인증업소의 HACCP 팀장',
            memo:'인증 후 매년 1회 의무 보수교육입니다. 신분증 필수.',
-           form:'forms/HACCP_정기과정_교육수강신청서.docx' },
-  remote:{ group:'HACCP 교육', name:'HACCP 정기과정 (비대면 원격교육)', short:'정기(원격)', tag:'연 1회 의무 · 비대면', hours:'4시간', price:100000,
-           target:'HACCP 인증업소의 HACCP 팀장 (교육장에 오지 않고 받는 방식)',
-           memo:'정기과정을 비대면(원격)으로 받는 과정입니다. 수강 방법은 담당자에게 문의하세요.',
            form:'forms/HACCP_정기과정_교육수강신청서.docx' },
   mem:   { group:'HACCP 교육', name:'HACCP 팀원과정', short:'팀원', tag:'연 1회', hours:'4시간', price:100000,
            target:'HACCP 조직도상의 HACCP 팀원',
@@ -657,7 +664,6 @@ const PLAN = [
   { c:'mgr',    time:'09:30 ~ 11:30', dates:['1/19','3/16','5/18','7/13','9/21','11/16','12/14'] },
   { c:'lead',   time:'09:00 ~ 18:00', dates:['1/20~21','2/24~25','3/17~18','4/14~15','5/19~20','6/16~17','7/14~15','8/19~20','9/22~23','10/20~21','11/17~18','12/15~16'] },
   { c:'reg',    time:'13:30 ~ 17:30', dates:['1/19','2/23','3/16','4/13','5/18','6/15','7/13','8/18','9/21','10/19','11/16','12/14'] },
-  { c:'remote', time:null,            dates:['1/8','2/26','3/19','4/30','6/18','7/26','8/6','9/3','10/22','11/19','12/3','12/17'] },
   { c:'mem',    time:'13:30 ~ 17:30', dates:['6/14','11/15'] },
   { c:'label',  time:null,            dates:['4/16','9/30'] },
   { c:'law',    time:null,            dates:['6/28','10/25'] }
@@ -702,7 +708,7 @@ PLAN.forEach(p => p.dates.forEach(ds => {
   day.items.push({ c:p.c, time:p.time, id:`${YEAR}-${key}|${p.c}` });
 }));
 const DAYS = {}; MONTHS.forEach(m => DAYS[m.n] = Object.keys(BYMONTH[m.n]).sort().map(k => BYMONTH[m.n][k]));
-const ORDER = {mgr:1, reg:2, remote:3, lead:4, mem:5, label:6, law:7};
+const ORDER = {mgr:1, reg:2, lead:3, mem:4, label:5, law:6};
 MONTHS.forEach(m => DAYS[m.n].forEach(day => day.items.sort((a,b) => ORDER[a.c]-ORDER[b.c])));
 
 const dayLabel = (day, long) => {
@@ -754,7 +760,7 @@ function renderSchedule(){
         return `<div class="crs">
           <div class="c-name"><h4>${esc(c.name)}</h4><span class="tag">${esc(c.tag)} · ${esc(c.hours)}</span></div>
           <div><span class="lbl">교육 시간</span><span class="time" ${it.time?'':'style="font-size:18px;color:var(--sub);"'}>${esc(timeText(it))}</span></div>
-          <div class="price"><span class="lbl">수강료</span><b>${won(c.price)}</b></div>
+          <div class="price"><span class="lbl">수강료 (2027년 할인가)</span>${priceHTML(c,true)}</div>
           <div class="c-btn"><button type="button" class="btn btn-blue" data-pick="${it.id}">신청하기 →</button></div>
         </div>`;
       }).join('');
@@ -780,7 +786,7 @@ function renderYearTable(){
       const ds = DAYS[m.n].filter(d => d.items.some(i => i.c===k)).map(d => d.e ? `${d.d}~${d.e}` : `${d.d}`);
       return `<td>${ds.join('<br>')}</td>`;
     }).join('');
-    return `<tr><td class="nm">${esc(c.name)}<span class="sub-note">${esc(c.hours)}</span></td><td>${won(c.price)}</td>${cells}</tr>`;
+    return `<tr><td class="nm">${esc(c.name)}<span class="sub-note">${esc(c.hours)}</span></td><td>${DISCOUNT?`<s style="color:#777;font-size:14px;">${won(c.price)}</s><br>`:''}<b style="color:var(--red);">${won(salePrice(c))}</b></td>${cells}</tr>`;
   }).join('');
   document.getElementById('yearTable').innerHTML = `<table class="year-table"><thead><tr><th>과정명</th><th>수강료</th>${MONTHS.map(m => `<th>${m.label}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table>`;
 }
@@ -791,14 +797,14 @@ function renderGuide(){
   document.getElementById('guideGrid').outerHTML = Object.entries(groups).map(([g, arr]) =>
     `<h3 class="guide-h">${g}</h3><div class="guide-grid">` + arr.map(c => `
     <div class="guide"><h3>${esc(c.name)}</h3><div class="g-meta">${esc(c.tag)} · ${esc(c.hours)}</div>
-    <dl><dt>이런 분께</dt><dd>${esc(c.target)}</dd><dt>수강료</dt><dd><b style="color:var(--red);">${won(c.price)}</b></dd><dt>참고</dt><dd>${esc(c.memo)}</dd></dl></div>`).join('') + `</div>`).join('');
+    <dl><dt>이런 분께</dt><dd>${esc(c.target)}</dd><dt>수강료</dt><dd>${priceHTML(c,false)}</dd><dt>참고</dt><dd>${esc(c.memo)}</dd></dl></div>`).join('') + `</div>`).join('');
 }
 
 function pickRow(o){
   const c = COURSES[o.c];
   return `<label class="pick ${selected.has(o.id)?'on':''}"><input type="checkbox" data-id="${o.id}" ${selected.has(o.id)?'checked':''}>
     <span><span class="p-name">${esc(c.name)}</span><br><span class="p-when">${dayLabel(o.day,true)} · ${esc(timeText(o))}</span></span>
-    <span class="p-price">${won(c.price)}</span></label>`;
+    <span class="p-price">${DISCOUNT?`<s>${won(c.price)}</s>`:''}${won(salePrice(c))}</span></label>`;
 }
 
 function renderApply(){
@@ -825,9 +831,6 @@ function renderApply(){
   if(noForm.length) dl += `<div class="dl-empty" style="text-align:left;">※ <b>${noForm.map(k => esc(COURSES[k].name)).join(', ')}</b> 과정은 신청서 파일이 따로 없습니다. 3단계 메일에 <b>업체명·성함·연락처·희망 과정</b>을 적어 보내시거나 전화로 신청해 주세요.</div>`;
   document.getElementById('dlList').innerHTML = dl || `<div class="dl-empty">① 단계에서 과정을 선택하면 신청서 내려받기 버튼이 나타납니다.</div>`;
 
-  const subject = chosen.length ? `[교육 신청] ${chosen.map(o => dayLabel(o.day)+' '+COURSES[o.c].short).join(', ')}` : '[교육 신청]';
-  const bodyTxt = `신청 과정:\n${chosen.length ? chosen.map(o => `- ${dayLabel(o.day,true)} ${COURSES[o.c].name}`).join('\n') : '- '}\n\n업체명:\n신청자 성함:\n연락처:\n\n※ 작성·서명한 신청서 사진(또는 스캔 파일)을 첨부해 주세요.`;
-  document.getElementById('mailBtn').href = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyTxt)}`;
 }
 
 function renderInstructors(){
